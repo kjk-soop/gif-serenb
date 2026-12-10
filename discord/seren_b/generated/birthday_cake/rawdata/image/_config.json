@@ -1,0 +1,21 @@
+{
+  "prompt": "Chibi girl from the reference image, same design, art style and proportions, facing the camera, standing behind a small round birthday cake on a table in front of her, the cake has three lit candles, her hands rest on the table edge, happy smile, eyes looking at the candles. Background: solid soft pink filled edge to edge with many small and large pink hearts scattered evenly. The skirt hangs straight down and still. Full upper body and cake visible, centered, small margin.",
+  "reference_image_note": "front/base.png-equivalent chibi_front.png as reference",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/seren_b/00_resource/01_key_frame/ref/chibi_front.png",
+    "additional_reference_images": null,
+    "composition_image": null,
+    "previz_prefix": null,
+    "size": "1024x1024",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "seren_b birthday_cake keyframe: cake with candles, pink heart background"
+}

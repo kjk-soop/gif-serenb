@@ -1,0 +1,21 @@
+{
+  "prompt": "Full-body chibi girl seen exactly from behind, back to the camera, face not visible, pink bob hair covering the back of her head, large white ribbon bow tied at the back of the dress. Same chibi character as the reference image, identical art style and proportions: huge head, tiny body, short legs, thick dark outline, flat cel colors, short pink bob hair with an ahoge, white frilled dress with ribbon bows, white shoes. Standing straight, arms relaxed at her sides, the skirt hangs straight down and still. Flat vivid green chroma-key background (#00FF00) edge to edge, character centered, full body with a small margin.",
+  "reference_image_note": "chibi_front.png = frame 197 of base_make video (approved chibi look)",
+  "max_dimension": 768,
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dola-seedream-5-0-flash-260915",
+    "reference_image": "output/discord/seren_b/00_resource/01_key_frame/ref/chibi_front.png",
+    "additional_reference_images": null,
+    "composition_image": null,
+    "previz_prefix": null,
+    "size": "1024x1024",
+    "output_format": "png",
+    "response_format": null,
+    "watermark": false,
+    "background": null,
+    "optimize_prompt_options": null,
+    "layer_decomposition": null
+  },
+  "note": "seren_b previz keyframe: back"
+}

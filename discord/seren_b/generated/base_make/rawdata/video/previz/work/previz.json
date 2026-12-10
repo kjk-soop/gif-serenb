@@ -1,0 +1,11 @@
+{"fps": 24, "duration": 5, "keys": [
+  {"frame": 0, "root": {"loc": [0, 0, 0], "squash": 1.0},
+   "bones": {"spine": [0, 0, 0], "head": [0, 0, 0], "arm.L": [0, 0, -10], "arm.R": [0, 0, 10],
+             "forearm.L": [0, 0, 0], "forearm.R": [0, 0, 0], "leg.L": [0, 0, 0], "leg.R": [0, 0, 0]}},
+  {"frame": 18, "bones": {"arm.R": [-30, 0, 10], "forearm.R": [-120, 0, 0], "head": [0, 0, 0]}},
+  {"frame": 36, "bones": {"head": [0, 0, 10], "spine": [0, 0, 3]}},
+  {"frame": 60, "bones": {"head": [0, 0, -10], "spine": [0, 0, -3]}},
+  {"frame": 84, "bones": {"head": [0, 0, 10], "spine": [0, 0, 3]}},
+  {"frame": 100, "bones": {"head": [0, 0, 0], "spine": [0, 0, 0]}},
+  {"frame": 119, "bones": {"head": [0, 0, 0], "arm.R": [-30, 0, 10], "forearm.R": [-120, 0, 0]}}
+]}

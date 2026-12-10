@@ -1,0 +1,25 @@
+{
+  "constraints": "",
+  "character_description": "",
+  "note": "seren_b base_make v3: chibi keyframe, still skirt, 10s, no previz",
+  "prompt": "[Motion] Fixed shot, camera does not move. Shot 1: the girl spins one full turn in place and stands relaxed, arms at her sides. Shot 2: she spins one full turn, then spreads her legs apart and raises both arms up in a cheer. Shot 3: she spins one full turn, then strikes a fighting pose with both fists clenched in front of her chest. Shot 4: she spins one full turn, then sits down on the ground. Shot 5: she spins one full turn, then lies down on her back. Shot 6: she stands up, spins one full turn, closes one eye in a cute wink and holds up a V sign. Each pose flows straight into the next spin, and her face stays cute throughout.",
+  "prompt_suffix": "[Character] Chibi-style girl keeps her exact design: huge head, tiny body, short legs, thick dark outlines, flat cel colors, short pink bob hair with bangs and an ahoge, big round pink eyes, one silver hair clip on the right side of the image, white dress with frills and ribbon bows, large white bow at the collar, white shoes, faces the camera again after every spin. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion, stays in chibi style in every shot. Keep only the girl in frame, subtitle-free. Flat vivid green chroma-key background(#00FF00) stays uniform throughout. No sparkles or particle effects. The skirt hangs straight down and stays still, never flares, lifts or flutters, even while spinning; no fluttering of the hair or ribbons either.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/seren_b/generated/base_make/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 10,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "constraints": "",
+  "character_description": "",
+  "note": "seren_b birthday_cake: blow out candles, 5s, pink heart background",
+  "prompt": "[Motion] Fixed shot, camera does not move. 0-1.5s: the girl smiles at the three lit candles on the cake, the flames flicker gently. 1.5-3s: she takes a deep breath, her cheeks puff out cutely, lips pursed. 3-4s: she blows once toward the cake, all three flames go out and thin wisps of smoke rise. 4-5s: she looks up at the camera with a happy smile and closes her eyes in joy. Her face stays cute throughout.",
+  "prompt_suffix": "[Character] Chibi-style girl keeps her exact design: huge head, tiny body, thick dark outlines, flat cel colors, short pink bob hair with bangs and an ahoge, big round pink eyes, one silver hair clip on the right side of the image, white dress with frills and ribbon bows, large white bow at the collar. The cake, candles, table and soft pink background filled with pink hearts stay exactly as in the image. [Constraints] Starting from this image. Static camera, same proportions and framing, no color shift or body distortion, stays in chibi style. Keep only the girl, cake and table in frame, subtitle-free. The pink heart background stays still and uniform throughout. No sparkles or particle effects other than the candle flames and smoke. No fluttering of the hair, clothes or ribbons.",
+  "api_parameter": {
+    "platform": "byteplus",
+    "model": "dreamina-seedance-2-0-mini-260615",
+    "keyframe": "output/discord/seren_b/generated/birthday_cake/rawdata/image/base.png",
+    "last_frame": null,
+    "fps": 24,
+    "duration": 5,
+    "ratio": "1:1",
+    "watermark": false,
+    "generate_audio": false,
+    "poll_interval_s": 10,
+    "timeout_s": 300,
+    "resolution": null,
+    "seed": null,
+    "camera_fixed": null,
+    "return_last_frame": null,
+    "callback_url": null
+  }
+}
