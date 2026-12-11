@@ -30,8 +30,8 @@
 
 폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값
 
-## discord/seren_b (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack" target="_blank" rel="noopener">⬇️</a>)
+## discord/seren_b <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack" target="_blank" rel="noopener"><img src="assets/icons/download.svg" width="20" alt="⬇️"></a>
 
 |   |   |   |
-|---|---|---|
-| <img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.038_320_ic.webp" width="160" alt="birthday_cake"><br><a href="https://github.com/kjk-soop/gif-serenb/tree/master/discord/seren_b/pack/birthday_cake" target="_blank" rel="noopener">📂</a> · <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack%2Fbirthday_cake" target="_blank" rel="noopener">⬇️</a> |   |   |
+|:---:|:---:|:---:|
+| <img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.038_320_ic.webp" width="160" alt="birthday_cake"><br><a href="https://github.com/kjk-soop/gif-serenb/tree/master/discord/seren_b/pack/birthday_cake" target="_blank" rel="noopener"><img src="assets/icons/folder.svg" width="20" alt="📂"></a> · <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack%2Fbirthday_cake" target="_blank" rel="noopener"><img src="assets/icons/download.svg" width="20" alt="⬇️"></a> |   |   |
