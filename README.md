@@ -12,7 +12,7 @@
 | 파일 | 용도 |
 |---|---|
 | `128_ic.webp` | 이모지용 |
-| `240_ic.png` | 디스코드 스티커용 (APNG) |
+| `240_ic.png` | 디스코드 스티커용 (APNG). 512 KB를 넘으면 프레임을 버리는 대신 8 px씩(240, 232, …) 줄이며, 파일명의 크기는 실제 크기 |
 | `320_ic.webp` | 원본 사이즈 ic |
 | `320_tc.webp` | 원본 사이즈 tc |
 
@@ -32,12 +32,12 @@
 
 폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값입니다.
 
-## 320 미리보기 (ic / tc)
+## 320 미리보기
 
-클릭하면 해당 팩킹 폴더로 이동합니다.
+포즈마다 320 ic를 대표 이미지로 보여 주고, ic가 없으면 320 tc를 보여 줍니다. 클릭하면 해당 팩킹 폴더로 이동합니다.
 
 ## discord/seren_b
 
-| pose | ic | tc |
+|   |   |   |
 |---|---|---|
-| [birthday_cake](discord/seren_b/pack/birthday_cake) | <a href="discord/seren_b/pack/birthday_cake"><img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.038_320_ic.webp" width="160" alt="birthday_cake birthday_cake_006-121_116_0.038_320_ic.webp"></a> | <a href="discord/seren_b/pack/birthday_cake"><img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.052_320_tc.webp" width="160" alt="birthday_cake birthday_cake_006-121_116_0.052_320_tc.webp"></a> |
+| <a href="discord/seren_b/pack/birthday_cake"><img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.038_320_ic.webp" width="160" alt="birthday_cake"></a> |   |   |
