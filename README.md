@@ -30,13 +30,8 @@
 
 폴더의 `_config.json`은 그 포즈를 팩킹할 때 확정된 설정값
 
-## 다운로드 방법
-
-제목 옆에 다운로드를 클릭하시면 **전체 다운로드**  
-아래 이미지를 클릭하면 해당 이미지를 클릭하면 **개별 다운로드**
-
-## discord/seren_b (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack" target="_blank" rel="noopener">전체 다운로드</a>)
+## discord/seren_b (<a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack" target="_blank" rel="noopener">⬇️</a>)
 
 |   |   |   |
 |---|---|---|
-| <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack%2Fbirthday_cake" target="_blank" rel="noopener"><img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.038_320_ic.webp" width="160" alt="birthday_cake"></a> |   |   |
+| <img src="discord/seren_b/pack/birthday_cake/birthday_cake_006-121_116_0.038_320_ic.webp" width="160" alt="birthday_cake"><br><a href="https://github.com/kjk-soop/gif-serenb/tree/master/discord/seren_b/pack/birthday_cake" target="_blank" rel="noopener">📂</a> · <a href="https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fkjk-soop%2Fgif-serenb%2Ftree%2Fmaster%2Fdiscord%2Fseren_b%2Fpack%2Fbirthday_cake" target="_blank" rel="noopener">⬇️</a> |   |   |
